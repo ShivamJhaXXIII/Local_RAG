@@ -1,4 +1,4 @@
-# Building RAG
+# Local RAG
 
 Small local RAG app for asking questions about PDF files. It uses Streamlit for the UI, `PdfReader` to extract text, `LocalEmbedding` to build a vector index, and `AiModel` to answer questions with a local Qwen model.
 
